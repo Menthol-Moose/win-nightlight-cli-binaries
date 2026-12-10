@@ -4,7 +4,7 @@ This project simply builds a binary exe of kvnxiao's [win-nightlight-cli](https:
 
 Handy solution for the years-old Windows bug where Night Light does not properly toggle off according to its schedule:
 
-In Task Scheduler, create a new task that runs on workstation unlock, and have the action start program `conhost.exe` with additional parameter `--headless cmd /c "[full path]\wnl.exe toggle && [full path]\wnl.exe toggle"
+In Task Scheduler, create a new task that runs on workstation unlock, and have the action start program `conhost.exe` with additional parameter `--headless cmd /c "[full path]\wnl.exe toggle && [full path]\wnl.exe toggle"`
 
 ## Overview
 
