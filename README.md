@@ -1,4 +1,6 @@
-# Windows Night Light CLI and Rust libraries
+# Compiled Windows x64 exe binary of win-nightlight-cli
+
+This project simply builds a binary exe of kvnxiao's [win-nightlight-cli](https://github.com/kvnxiao/win-nightlight-cli). 
 
 ## Overview
 
